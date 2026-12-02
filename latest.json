@@ -1,11 +1,11 @@
 {
-    "version":  "1.6.9",
-    "notes":  "Setup Hub Pro v1.6.9",
-    "pub_date":  "2026-11-26T17:52:47Z",
+    "version":  "1.6.10",
+    "notes":  "Setup Hub Pro v1.6.10",
+    "pub_date":  "2026-12-02T02:57:39Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTY2RlWmc4ZXhDVnNZSHR4dHlyZmhvd0RkelY5UWFHNllhTmVWaTFDajBTYXpTV1RyWnZkMTRUVFp4M1hpUld5c0Q4aUxRMEQ0UVhETWY1NkFBR1Q4Zy90LzJZOFMxN3dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NzE1NTY3CWZpbGU6U2V0dXBIdWJQcm9fMS42LjlfeDY0X2VzLUVTLm1zaQo4K0hmSnBUMmNaazgrZXpjQVI4NmtpRmZCZmNLU2VQb2JMT2FCN2wyVHFseFMzQXFiQzlJOWdVUHNVNzIrZ3RzZU1KSDZpcmxkaWUxbkNqdnlnUGxEZz09Cg==",
-                                             "url":  "https://github.com/matimura/ac-setup-hub-releases/releases/latest/download/SetupHubPro_1.6.9_x64_es-ES.msi"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTY2RlWmc4ZXhDVnJ3UTJPRm40WFRROEdCY1FKcGdlcUR4Y0Y3MHFScmdUQ0IyUDYySmRlYTI2MzhKWUExd1hiK0RCQUZRSk5CeUZhK3FTSWlhMnl5RktoM2FuQmpKWGdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTgwMjU4CWZpbGU6U2V0dXBIdWJQcm9fMS42LjEwX3g2NF9lcy1FUy5tc2kKWWQ3QWswU1cwWE1ENzNrUFJSdXpGTE9zeVNvUDB2MmpNMGtYaUNRN21ycGNRL2RTSVlqYU53RG9VakFzZG5ST0FQZlcvQWR2cUdENTVCdGZQWjV0Qmc9PQo=",
+                                             "url":  "https://github.com/matimura/ac-setup-hub-releases/releases/latest/download/SetupHubPro_1.6.10_x64_es-ES.msi"
                                          }
                   }
 }
